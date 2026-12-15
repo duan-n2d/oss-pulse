@@ -31,30 +31,30 @@ costs nothing to run.
 ## Results
 
 <!-- RESULTS:START -->
-As of **2026-12-14**: 14 repositories, **41,394 human-authored, non-draft PRs** opened in the 365 days up to that date, 7,830 pseudonymised human contributors. Sorted by median time to first human response.
+As of **2026-12-15**: 14 repositories, **41,620 human-authored, non-draft PRs** opened in the 365 days up to that date, 7,867 pseudonymised human contributors. Sorted by median time to first human response.
 
 | Repository | PRs | Merge rate | Median first response | Unanswered after 7 d | Median time to merge | Merger bus factor | PyPI downloads, 30 d |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| delta-io/delta-rs | 700 | 89% | 6.4 h | 13% | 17.3 h | 1 | 10,783,729 |
-| apache/spark † | 7,414 | n/a | 6.7 h | 15% | n/a | n/a | 47,388,638 |
-| apache/airflow | 12,668 | 82% | 7.9 h | 21% | 25.2 h | 5 | 5,182,665 |
-| apache/iceberg-python | 1,010 | 74% | 10.2 h | 28% | 2.1 d | 1 | 23,633,013 |
+| delta-io/delta-rs | 699 | 89% | 6.5 h | 13% | 17.5 h | 1 | 11,007,178 |
+| apache/spark † | 7,471 | n/a | 6.7 h | 16% | n/a | n/a | 47,775,905 |
+| apache/airflow | 12,745 | 82% | 8.0 h | 21% | 25.3 h | 5 | 5,240,765 |
+| apache/iceberg-python | 1,042 | 75% | 8.7 h | 28% | 46.3 h | 1 | 23,937,073 |
 | apache/arrow-js | 45 | 95% | 11.3 h | 44% | 2.4 d | 1 | n/a |
-| dbt-labs/dbt-core | 1,419 | 51% | 11.4 h | 55% | 7.0 h | 3 | 24,124,517 |
-| duckdb/duckdb | 6,952 | 83% | 11.6 h | 39% | 21.5 h | 1 | 114,936,503 |
-| apache/flink | 2,838 | 86% | 12.3 h | 29% | 29.0 h | 3 | 149,433 |
-| pola-rs/polars | 3,600 | 85% | 14.9 h | 46% | 16.4 h | 1 | 80,176,384 |
-| moj-analytical-services/splink | 217 | 91% | 16.7 h | 53% | 3.0 h | 1 | 1,524,461 |
-| apache/arrow | 1,898 | 83% | 18.2 h | 29% | 3.2 d | 2 | 401,177,667 |
-| great-expectations/great_expectations | 571 | 80% | 20.8 h | 54% | 24.0 h | 1 | 18,767,875 |
-| dagster-io/dagster | 977 | 60% | 22.5 h | 65% | 28.1 h | 3 | 10,093,838 |
-| huggingface/datasets | 1,085 | 66% | 2.3 d | 74% | 26.1 h | 1 | 63,108,021 |
+| dbt-labs/dbt-core | 1,423 | 51% | 11.4 h | 55% | 7.0 h | 3 | 24,554,974 |
+| duckdb/duckdb | 6,989 | 83% | 11.6 h | 40% | 21.5 h | 1 | 116,990,034 |
+| apache/flink | 2,850 | 86% | 12.4 h | 29% | 29.0 h | 3 | 154,193 |
+| pola-rs/polars | 3,618 | 85% | 15.0 h | 46% | 16.4 h | 1 | 81,756,384 |
+| moj-analytical-services/splink | 217 | 91% | 16.7 h | 53% | 3.0 h | 1 | 1,550,246 |
+| apache/arrow | 1,873 | 83% | 17.5 h | 29% | 3.0 d | 2 | 404,470,009 |
+| great-expectations/great_expectations | 576 | 81% | 20.8 h | 54% | 23.2 h | 1 | 18,847,611 |
+| dagster-io/dagster | 984 | 59% | 22.5 h | 65% | 28.1 h | 3 | 10,340,975 |
+| huggingface/datasets | 1,088 | 67% | 2.3 d | 74% | 26.0 h | 1 | 63,071,802 |
 
 † Merges happen outside GitHub's merge button (GitHub records accepted PRs as closed), so merge metrics are not measurable from GitHub.
 
-* Across repos (median of repo medians), newcomers wait **20.4 h** for a first response versus **4.6 h** for maintainers, and their PRs merge **55%** of the time versus **93%**.
-* GH Archive coverage: a median hour held **157,822** public events before 2026 and **4,986** in the 14 days to 2026-12-14 (3%); the first sampled day below 20% of the baseline was **2026-10-16** (75 days sampled). Star/fork/comment counts from GH Archive are therefore shown with their coverage, not as totals.
-* Volume monitor: 275 anomalous observations flagged across all series.
+* Across repos (median of repo medians), newcomers wait **20.9 h** for a first response versus **4.2 h** for maintainers, and their PRs merge **55%** of the time versus **93%**.
+* GH Archive coverage: a median hour held **157,822** public events before 2026 and **4,295** in the 14 days to 2026-12-15 (3%); the first sampled day below 20% of the baseline was **2026-10-16** (76 days sampled). Star/fork/comment counts from GH Archive are therefore shown with their coverage, not as totals.
+* Volume monitor: 270 anomalous observations flagged across all series.
 <!-- RESULTS:END -->
 
 The dashboard has the full picture, including response-time distributions, weekly
