@@ -31,29 +31,29 @@ costs nothing to run.
 ## Results
 
 <!-- RESULTS:START -->
-As of **2026-12-23**: 14 repositories, **42,272 human-authored, non-draft PRs** opened in the 365 days up to that date, 8,053 pseudonymised human contributors. Sorted by median time to first human response.
+As of **2026-12-24**: 14 repositories, **42,419 human-authored, non-draft PRs** opened in the 365 days up to that date, 8,082 pseudonymised human contributors. Sorted by median time to first human response.
 
 | Repository | PRs | Merge rate | Median first response | Unanswered after 7 d | Median time to merge | Merger bus factor | PyPI downloads, 30 d |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| apache/iceberg-python | 1,155 | 76% | 5.4 h | 24% | 41.2 h | 1 | 24,762,032 |
-| apache/spark † | 7,579 | n/a | 6.9 h | 16% | n/a | n/a | 48,088,987 |
-| delta-io/delta-rs | 710 | 89% | 6.9 h | 13% | 18.5 h | 1 | 11,747,822 |
-| apache/airflow | 12,926 | 82% | 8.3 h | 22% | 26.8 h | 5 | 5,195,610 |
+| apache/iceberg-python | 1,179 | 77% | 4.8 h | 24% | 40.7 h | 1 | 24,908,532 |
+| apache/spark † | 7,602 | n/a | 6.9 h | 16% | n/a | n/a | 47,988,558 |
+| delta-io/delta-rs | 712 | 89% | 7.1 h | 13% | 19.0 h | 1 | 11,850,630 |
+| apache/airflow | 12,973 | 82% | 8.4 h | 22% | 26.9 h | 5 | 5,205,084 |
 | apache/arrow-js | 55 | 95% | 11.3 h | 47% | 2.4 d | 1 | n/a |
-| duckdb/duckdb | 7,128 | 83% | 11.4 h | 41% | 21.6 h | 1 | 132,022,765 |
-| dbt-labs/dbt-core | 1,448 | 50% | 12.3 h | 56% | 8.0 h | 3 | 24,968,530 |
-| apache/flink | 2,880 | 86% | 12.6 h | 29% | 28.9 h | 3 | 179,566 |
-| pola-rs/polars | 3,654 | 85% | 15.4 h | 47% | 16.6 h | 1 | 85,690,716 |
-| moj-analytical-services/splink | 208 | 91% | 16.7 h | 51% | 3.3 h | 1 | 1,523,418 |
-| apache/arrow | 1,882 | 83% | 17.0 h | 29% | 3.1 d | 3 | 410,017,685 |
-| great-expectations/great_expectations | 571 | 80% | 21.1 h | 56% | 23.8 h | 1 | 18,822,161 |
-| dagster-io/dagster | 971 | 56% | 34.6 h | 69% | 47.5 h | 3 | 10,848,813 |
-| huggingface/datasets | 1,105 | 66% | 2.3 d | 74% | 26.6 h | 1 | 64,211,811 |
+| duckdb/duckdb | 7,161 | 83% | 11.4 h | 41% | 21.7 h | 1 | 133,159,858 |
+| dbt-labs/dbt-core | 1,452 | 50% | 12.3 h | 56% | 8.0 h | 3 | 24,898,354 |
+| apache/flink | 2,880 | 86% | 12.6 h | 30% | 29.0 h | 3 | 183,719 |
+| pola-rs/polars | 3,665 | 85% | 15.6 h | 46% | 16.6 h | 1 | 85,281,527 |
+| moj-analytical-services/splink | 208 | 91% | 16.7 h | 51% | 3.3 h | 1 | 1,534,069 |
+| apache/arrow | 1,883 | 83% | 17.0 h | 29% | 3.1 d | 2 | 408,639,776 |
+| great-expectations/great_expectations | 571 | 80% | 21.1 h | 56% | 23.8 h | 1 | 18,760,176 |
+| dagster-io/dagster | 966 | 55% | 41.6 h | 69% | 47.5 h | 3 | 10,818,834 |
+| huggingface/datasets | 1,112 | 66% | 2.3 d | 74% | 33.6 h | 1 | 63,048,583 |
 
 † Merges happen outside GitHub's merge button (GitHub records accepted PRs as closed), so merge metrics are not measurable from GitHub.
 
-* Across repos (median of repo medians), newcomers wait **21.7 h** for a first response versus **5.6 h** for maintainers, and their PRs merge **55%** of the time versus **92%**.
-* GH Archive coverage: a median hour held **157,822** public events before 2026 and **4,784** in the 14 days to 2026-12-23 (3%); the first sampled day below 20% of the baseline was **2026-10-16** (84 days sampled). Star/fork/comment counts from GH Archive are therefore shown with their coverage, not as totals.
+* Across repos (median of repo medians), newcomers wait **21.4 h** for a first response versus **5.6 h** for maintainers, and their PRs merge **56%** of the time versus **92%**.
+* GH Archive coverage: a median hour held **157,822** public events before 2026 and **4,920** in the 14 days to 2026-12-24 (3%); the first sampled day below 20% of the baseline was **2026-10-16** (85 days sampled). Star/fork/comment counts from GH Archive are therefore shown with their coverage, not as totals.
 * Volume monitor: 270 anomalous observations flagged across all series.
 <!-- RESULTS:END -->
 
